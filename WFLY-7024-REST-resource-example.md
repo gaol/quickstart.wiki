@@ -2,6 +2,7 @@
 
 1. Root REST resource class: `HelloWorld.java`:
 
+<noformat>
     package org.jboss.as.quickstarts.rshelloworld;
     import javax.ws.rs.GET;
     import javax.ws.rs.Path;
@@ -21,3 +22,4 @@
             return new SubHelloWorld();
         }
     }
+</noformat>
