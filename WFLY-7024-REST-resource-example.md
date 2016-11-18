@@ -60,7 +60,7 @@ The source code of the example can be found at: https://github.com/gaol/quicksta
         "outcome" => "success",
         "result" => {
             "resource-class" => "org.jboss.as.quickstarts.rshelloworld.HelloWorld",
-            "rest-resource-paths" => [{  <---  HERE IS THE METRICS ATTRIBUTE
+            "rest-resource-paths" => [{
                 "resource-path" => "/hello",
                 "consumes" => undefined,
                 "produces" => [
@@ -70,7 +70,7 @@ The source code of the example can be found at: https://github.com/gaol/quicksta
                 "java-method" => "java.lang.String org.jboss.as.quickstarts.rshelloworld.HelloWorld.hello()",
                 "resource-methods" => ["GET /wildfly-helloworld-rs/rest/hello"]
             }],
-            "sub-resource-locators" => [{   <---  HERE IS THE METRICS ATTRIBUTE
+            "sub-resource-locators" => [{
                 "resource-class" => "org.jboss.as.quickstarts.rshelloworld.SubHelloWorld",
                 "rest-resource-paths" => [{
                     "resource-path" => "/hello/sub/",
