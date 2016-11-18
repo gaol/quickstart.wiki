@@ -29,15 +29,17 @@ public class SubHelloWorld {
 }
 </pre>
 
-> Assume the war file is called: `rest.war`
+Assume the war file is called: `wildfly-helloworld-rs.war`
 
-> The source code of the example can be found at: https://github.com/gaol/quickstart/tree/WFLY-7210-examples/helloworld-rs
+The source code of the example can be found at: https://github.com/gaol/quickstart/tree/WFLY-7210-examples/helloworld-rs
+
+> NOTE: the only root REST resource is `HelloWorld.java`, which means there will be only one child resource in the management model under `/deployment=wildfly-helloworld-rs.war/subsystem=jaxrs/rest-resource=org.jboss.as.quickstarts.rshelloworld.HelloWorld`
 
 ## Command to show the REST resources in WildFly:
 
 ### Show child resources only
 <pre>
-[standalone@localhost:9990 /] /deployment=rest.war/subsystem=jaxrs:read-children-resources(child-type=rest-resource)
+[standalone@localhost:9990 /] /deployment=wildfly-helloworld-rs.war/subsystem=jaxrs:read-children-resources(child-type=rest-resource)
 {
     "outcome" => "success",
     "result" => {"org.jboss.as.quickstarts.rshelloworld.HelloWorld" => {}}
@@ -85,4 +87,6 @@ public class SubHelloWorld {
 
 </pre>
 
+
+> `rest-resource-paths` and `sub-resource-locators` are metrics attributes of the management resource: `/deployment=wildfly-helloworld-rs.war/subsystem=jaxrs/rest-resource=org.jboss.as.quickstarts.rshelloworld.HelloWorld`
 
