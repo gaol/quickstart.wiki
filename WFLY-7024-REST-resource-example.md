@@ -2,11 +2,9 @@
 
 1. Root REST resource class: `HelloWorld.java`
     package org.jboss.as.quickstarts.rshelloworld;
-
     import javax.ws.rs.GET;
     import javax.ws.rs.Path;
     import javax.ws.rs.Produces;
-
     @Path("/hello")
     @Produces({ "application/json", "text/plain" })
     public class HelloWorld {
@@ -15,7 +13,7 @@
         public String hello() {
             return "{\"result\":\"Hello World\"}";
         }
-    
+        
         // This is the sub resource locators
         @Path("sub")
         public SubHelloWorld subMessage() {
