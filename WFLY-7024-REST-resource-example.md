@@ -1,6 +1,7 @@
 ## Example REST classes:
 
-1. Root REST resource class: `HelloWorld.java`
+1. Root REST resource class: `HelloWorld.java`:
+
     package org.jboss.as.quickstarts.rshelloworld;
     import javax.ws.rs.GET;
     import javax.ws.rs.Path;
